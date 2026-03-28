@@ -9,8 +9,8 @@ public class Somar {
 		int numero = sc.nextInt();
 		System.out.println("Por favor digite o segundo número para ser somado");
 		int numero2 = sc.nextInt();
-		int soma = numero + numero2;
-		System.out.println("O total da soma é = " + "" + soma);
+		int soma = 0;
+		System.out.println("O total da soma é = " + "" + ( soma = (numero + numero2)) );
 		
 
 	}
